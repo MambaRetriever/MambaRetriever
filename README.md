@@ -15,7 +15,7 @@ CSE Department, University of California, San Diego
 
 La Jolla, CA 92093
 
-[![COLM 2025](https://img.shields.io/badge/COLM-2025-purple.svg)](https://colmweb.org/)&nbsp; [![arXiv](https://img.shields.io/badge/arXiv-2504.03101-<COLOR>.svg)](https://arxiv.org/abs/2504.03101)
+[![COLM 2025](https://img.shields.io/badge/COLM-2025-purple.svg)](https://colmweb.org/2025/)&nbsp; [![arXiv](https://img.shields.io/badge/arXiv-2504.03101-<COLOR>.svg)](https://arxiv.org/abs/2504.03101)
 
 </div>
 
